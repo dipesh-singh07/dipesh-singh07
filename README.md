@@ -1,7 +1,7 @@
 <!-- Hero Banner -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:111d2e,100:0f2d46&height=210&section=header&text=Dipesh%20Singh&fontSize=46&fontColor=f0f6fc&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%7C%20Full-Stack%20%26%20Generative%20AI&descSize=16&descColor=7dd3fc&descAlignY=60&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:111d2e,100:0f2d46&height=210&section=header&text=Dipesh%20Singh&fontSize=46&fontColor=f0f6fc&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%7C%20Full-Stack%20%26amp%3B%20Generative%20AI&descSize=16&descColor=7dd3fc&descAlignY=60&animation=fadeIn"
     alt="Dipesh Singh - Computer Science Engineering Student, Full-Stack and Generative AI Banner"
     width="100%"
   />
